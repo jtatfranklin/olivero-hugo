@@ -1,0 +1,51 @@
+/* Olivero Theme for Hugo - CSS Variables and Design System */
+
+/* Main color overrides - dark green for vision contrast */
+:root {
+  --color-primary: #1A6602;
+  --color-text: #1a1a1a;
+  --color-background: #ffffff;
+}
+
+/* Hugo pagination styling */
+ul.pagination.pagination-default {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+  border: none;
+}
+
+ul.pagination.pagination-default li.page-item {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+ul.pagination.pagination-default li.page-item .page-link {
+  display: block;
+  padding: 8px 13px;
+  text-decoration: none;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+ul.pagination.pagination-default li.page-item.active .page-link {
+  background-color: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+ul.pagination.pagination-default li.page-item.disabled .page-link {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+ul.pagination.pagination-default li.page-item .page-link:hover:not([aria-disabled="true"]) {
+  background-color: var(--color-primary);
+  color: #fff;
+}

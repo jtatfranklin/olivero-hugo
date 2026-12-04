@@ -1,233 +1,42 @@
 ---
-title: "About Olivero Hugo Theme"
-date: 2024-02-07T11:00:00Z
-author: "Theme Developer"
-description: "Learn about the Olivero Hugo theme and its mission to bring accessible, modern design to Hugo sites."
+title: "About PlayOutdoorsLA.com"
+date: 2026-12-03T10:00:00Z
+author: "Franklin Associates"
+description: "This website makes Louisiana's SCORP document publicly available as required by federal agencies."
 ---
 
-# About Olivero Hugo Theme
+# About This Website
 
-The Olivero Hugo Theme is a faithful replication of Drupal's award-winning Olivero theme, bringing its modern design and exceptional accessibility to the Hugo static site generator.
+Playoutdoorsla.com serves as the official website for Louisiana's Division of Outdoor Recreation. One of the responsibilities of the Division is to produce and update a statewide plan for outdoor recreation called the "SCORP". Preparation and periodic update of a **Statewide Comprehensive Outdoor Recreation Plan** is a requirement of the National Park Service for each state in order to maintain elegibility to receive grant funding through programs including the Land and Water Conservation Fund (LWCF). The SCORP documents must be publicly available, so this website is one method of publication. This website's purpose is twofold: to promote the ongoing [Statewide Comprehensive Outdoor Recreation Plan](https://www.lastateparks.com/grant-opportunities-for-outdoor-recreation/), and also to serve as a repository for outdoor recreational data collected as part of this and preceeding efforts, making this data available for public use.
 
-## Our Mission
+This website is produced and managed by [Franklin Associates, LLC](https://franklinassociates.com) through a contract with the state through Division of Outdoor Recreation. Any comments or correction requests should be directed to Franklin at webmaster@franklinassociates.com  mentioning the "playoutdoorsla.com" website in your message.
 
-We believe that **beautiful design** and **accessibility** should go hand in hand. Our mission is to provide Hugo users with a theme that:
+## The Division of Outdoor Recreation
 
-- **Looks professional** on all devices
-- **Works for everyone** regardless of ability
-- **Performs exceptionally** with fast load times
-- **Easy to customize** for any brand or purpose
+Louisiana's Division of Outdoor Recreation includes staff within Louisiana's Department of Culture, Recreation and Tourism - Office of State Parks, so they are under the office of the Lieutenant Governor. Outdoor Recreation staff have responsibilities both within and beyond Louisiana State Parks to include the implementation of the Recreational Trails and the Land and Water Conservation Fund Programs. Both of these programs review applications and award grant funding to entities for acquisition of land for public outdoor recreation facilities within Louisiana. 
 
-## The Olivero Legacy
+### Agency News
 
-Olivero was introduced as Drupal's default front-end theme in Drupal 9.1, replacing the decade-old Bartik theme. It represented a significant leap forward in:
+The News blog on this website is one method for the Division of Outdoor Recreation staff to post notices and display information relevant to both owner/managers and users of the diverse publicly accessible outdoor recreation sites across Louisiana. These include information about the SCORP update process which occurrs every five years, news and information about grant programs, and making outdoor recreation data available to the public for improved access to and knowledge of outdoor recreation opportunities and also for research.
 
-### Design Philosophy
+## SCORP - the Statewide Comprehensive Outdoor Recreation Plan
 
-- **Mobile-first approach** with responsive breakpoints
-- **Clean, modern aesthetics** with thoughtful spacing
-- **Vibrant color palette** that's both professional and engaging
-- **Consistent typography** using Lora and Metropolis fonts
+The Statewide Comprehensive Outdoor Recreation Plan (SCORP) identifies recreational amenities, needs and issues existing throughout the state of Louisiana. The document, updated every five years, outlines a plan for balancing environmental conservation and the provision of recreational facilities for the public. It provides key information for determining the distribution of federal funds through the Land and Water Conservation Fund (LWCF) to eligible applicants.  
+
+### LORI - the Louisiana Outdoor Recreation Inventory
+
+LORI is a map-based tool to make information about outdoor recreation sites within Louisiana available to the public. Modeled after [Florida's Outdoor Recreation Inventory platform](https://ca.dep.state.fl.us/mapdirect/), LORI allows website visitors to search map data by desired activity, by location, and by Provider (owner or manager of the site, or jurisdiction). The spatial data and facility attributes collected through the SCORP planning and research process yields data from federal and state agencies, parishes and municipalities, and also private providers of outdoor recreation facilities which are accessible to the public. This is why the LORI system may be more comprehensive than and is not duplicative of data tools offered by other agencies.
+
+Because Lori is a familiar name it easily lends itself to branding with a female character which we hope to further develop and promote as this information sharing platform expands.
+
+![Lori characture](/images/data/lori-article.jpg)
+
 
 ### Accessibility Commitment
 
-Olivero set new standards for accessibility in Drupal core:
+As an online property published on behalf of the State of Louisiana, this website strives to meet and continually achieve accessibility standards to ensure digital information is available to persons with visual, auditory, motor, and cognitive impairments. This website strives to meet WCAG 2.2 AA accessibility standards as published by the World Wide Web Consortium (W3C) which is an international body developing and publishing standards and guidelines related to accessibility, privacy, security, and web sustainability. See [w3.org](https://www.w3.org/) for more information. 
 
-- **WCAG 2.1 AA compliance** out of the box
-- **Semantic HTML5** markup for better screen reader support
-- **Keyboard navigation** for all interactive elements
-- **High contrast ratios** for text readability
-- **Focus management** for better user experience
+Certain features of this website, such as the interactive maps and data searches delivered through Lori, are particularly challenged to meet WCAG 2.2 guidelines. Yet their benefit to the overwhelming majority of website visitors delivering valuable information about outdoor recreation opportunities and locations cannot be denied. Persons experiencing challenges in utilizing these features are invited to contact the developer at webmaster@franklinassociates.com for assistance.
 
-## Hugo Integration
+The SCORP documents themselves will now be delivered in at least two formats: first is a printer-friendly and graphically rich PDF (Portable Document Format) which is a digital standard and has broad appeal. Second is an HTML (HyperText Markup Language) format which conforms to the requirements of screen reader devices often used by vision impaired persons.
 
-Bringing Olivero to Hugo required careful consideration of Hugo's architecture while maintaining the original design's integrity.
-
-### Template Structure
-
-We've organized the theme following Hugo best practices:
-
-```
-layouts/
-├── _partials/
-│   ├── header.html
-│   ├── footer.html
-│   └── scripts.html
-├── baseof.html
-├── home.html
-├── page.html
-└── section.html
-```
-
-### Asset Pipeline
-
-The theme uses Hugo's built-in asset processing:
-
-- **CSS custom properties** for easy customization
-- **Minified JavaScript** for navigation interactions
-- **Optimized images** with responsive loading
-- **Efficient caching** for better performance
-
-## Technical Features
-
-### Responsive Design
-
-Using modern CSS techniques:
-
-```css
-/* CSS Grid for layouts */
-.posts-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-  gap: var(--space-8);
-}
-
-/* Mobile-first approach */
-@media (min-width: 48rem) {
-  /* Tablet styles */
-}
-
-@media (min-width: 64rem) {
-  /* Desktop styles */
-}
-```
-
-### Accessibility Features
-
-Comprehensive ARIA implementation:
-
-- **Skip links** for keyboard navigation
-- **Landmark roles** for screen readers
-- **Descriptive labels** for all interactive elements
-- **Error handling** for form validation
-- **Focus management** for modal dialogs
-
-### Performance Optimization
-
-Built for speed:
-
-- **Minimal JavaScript** (only essential interactions)
-- **Efficient CSS** with modern layout methods
-- **Lazy loading** for images
-- **Resource hints** for faster loading
-- **Service worker** support for offline access
-
-## Customization Guide
-
-### Colors
-
-Customize the color scheme using CSS variables:
-
-```css
-:root {
-  --color-primary: #0055f4;
-  --color-text: #1a1a1a;
-  --color-background: #ffffff;
-}
-```
-
-### Typography
-
-Adjust fonts and spacing:
-
-```css
-:root {
-  --font-size-base: 1.125rem;
-  --line-height-normal: 1.5;
-  --font-lora: "Lora", serif;
-}
-```
-
-### Layout
-
-Modify grid and spacing:
-
-```css
-:root {
-  --grid-gap: 1.5rem;
-  --container-max-width: 1200px;
-  --space-8: 2rem;
-}
-```
-
-## Browser Support
-
-We support all modern browsers with graceful degradation:
-
-| Browser | Version | Features |
-|---------|---------|----------|
-| Chrome | 60+ | Full support |
-| Firefox | 55+ | Full support |
-| Safari | 12+ | Full support |
-| Edge | 79+ | Full support |
-| IE 11 | Limited | Basic functionality |
-
-## Contributing
-
-We welcome contributions from the community!
-
-### How to Contribute
-
-1. **Report bugs** on GitHub Issues
-2. **Suggest features** via discussions
-3. **Submit pull requests** for code improvements
-4. **Help with documentation**
-5. **Share your projects** using the theme
-
-### Development Setup
-
-```bash
-# Clone the repository
-git clone https://github.com/yourusername/olivero-hugo.git
-
-# Install dependencies
-npm install
-
-# Start development server
-hugo server -D
-```
-
-### Code Standards
-
-- **Follow Hugo conventions** for file organization
-- **Use semantic HTML5** for better accessibility
-- **Write clean CSS** with custom properties
-- **Document your code** with clear comments
-- **Test thoroughly** across browsers and devices
-
-## License
-
-This theme is licensed under the **GPL 2.0 License**, the same as the original Olivero theme for Drupal.
-
-## Support
-
-Need help? We've got you covered:
-
-- **Documentation**: Comprehensive guides and examples
-- **Community Forum**: Get help from other users
-- **GitHub Issues**: Report bugs and request features
-- **Email Support**: Direct assistance for premium users
-
-## Roadmap
-
-We're continuously improving the theme:
-
-### Version 1.1 (Planned)
-- [ ] Dark mode support
-- [ ] Additional color schemes
-- [ ] Enhanced search functionality
-- [ ] More layout options
-
-### Version 1.2 (Future)
-- [ ] Multi-language support improvements
-- [ ] Advanced customization options
-- [ ] Performance optimizations
-- [ ] Integration with popular Hugo modules
-
-## Thank You
-
-Thank you for choosing the Olivero Hugo Theme! We're excited to see what you'll create with it.
-
----
-
-*Built with ❤️ for the Hugo community*

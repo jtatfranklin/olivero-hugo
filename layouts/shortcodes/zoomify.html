@@ -1,0 +1,8 @@
+{{/*Shortcode for embedding image pyramid with Zoomify js*/}}
+{{/*use zoomify data_folder_name_in_static*/}}
+
+<script type="text/javascript" src="{{ .Site.BaseURL }}js/ZoomifyImageViewerFree-min.js"></script>
+<script type="text/javascript"> Z.showImage("zoomContainer", "{{ .Site.BaseURL }}img/zoomifydata/{{ .Get "tileset" }}"); </script>
+
+<div id="zoomContainer" style="width:100%; height:500px; margin:auto; border:1px; border-style:solid; border-color:#696969; background-color:#000000;" ></div>
+<div><p><center>Use + and - to zoom in and out. Pan with mouse or touch.</center></p><br/></div>

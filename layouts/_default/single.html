@@ -1,0 +1,316 @@
+{{ define "main" }}
+{{ $sidebarEnabled := site.Params.layout.sidebar_enabled | default false }}
+{{ $sidebarPosition := site.Params.layout.sidebar_position | default "right" }}
+{{ $showTOC := site.Params.features.table_of_contents | default true }}
+{{ $showRelated := site.Params.features.related_posts | default true }}
+{{ $showShare := site.Params.blog.show_share_buttons | default true }}
+{{ $showComments := site.Params.blog.comments | default true }}
+
+{{ if $sidebarEnabled }}
+<div class="post-with-sidebar{{ if eq $sidebarPosition "left" }} sidebar--left{{ end }}">
+  <main class="post-main">
+{{ end }}
+
+<!-- Reading Progress Bar -->
+<div class="reading-progress" id="reading-progress">
+  <div class="reading-progress-bar" id="reading-progress-bar"></div>
+</div>
+
+<div class="container">
+  <article class="post-content{{ if $sidebarEnabled }} post-content--with-sidebar{{ end }}">
+    <header class="post-header">
+      {{ if .Params.category }}
+      <div class="post-category">
+        <span class="category-label">{{ .Params.category }}</span>
+      </div>
+      {{ end }}
+      
+      <h1 class="post-title">{{ .Title }}</h1>
+      
+      {{ if .Description }}
+      <p class="post-description">{{ .Description }}</p>
+      {{ end }}
+      
+      <div class="post-meta">
+        <div class="post-meta-left">
+          {{ if .Date }}
+          <time class="post-date" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">
+            {{ .Date.Format "January 2, 2006" }}
+          </time>
+          {{ end }}
+          
+          {{ if or (.Params.author) (site.Params.author) }}
+          <span class="post-author">by {{ .Params.author | default site.Params.author }}</span>
+          {{ end }}
+        </div>
+        
+        <div class="post-meta-right">
+          {{ if site.Params.blog.show_reading_time | default true }}
+          <span class="reading-time">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M8 5v3l2 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            {{ .ReadingTime }} min read
+          </span>
+          {{ end }}
+          
+          {{ if .WordCount }}
+          <span class="word-count">{{ .WordCount }} words</span>
+          {{ end }}
+        </div>
+      </div>
+  <!-- old code    
+      {{ if .Params.featured_image }}
+      <div class="post-featured-image">
+        <img src="{{ .Params.featured_image }}" alt="{{ .Title }}" loading="eager">
+      </div>
+      {{ end }} -->
+<!-- new code -->
+<!-- Page Bundle Featured Image -->
+{{ with .Params.featured_image }}
+  {{ $imagePath := . }}
+
+  {{ with $.Resources.GetMatch $imagePath }}
+  <div class="post-featured-image">
+    <img
+      src="{{ .RelPermalink }}"
+      alt="{{ $.Title }}"
+      loading="eager">
+  </div>
+  {{ else }}
+    {{ warnf "Featured image %q not found in bundle for post %q" $imagePath $.Title }}
+  {{ end }}
+{{ end }}
+<!-- End Page Bundle Featured Image -->
+<!-- new code end -->
+    </header>
+    
+    <div class="post-body-wrapper">
+      <!-- Table of Contents -->
+      {{ if and $showTOC (.Params.table_of_contents | default true) }}
+      {{ if .TableOfContents }}
+      <aside class="post-toc" id="post-toc">
+        <div class="toc-container">
+          <h2 class="toc-title">Table of Contents</h2>
+          {{ .TableOfContents }}
+        </div>
+      </aside>
+      {{ end }}
+      {{ end }}
+      
+      <div class="post-body">
+        {{ .Content }}
+      </div>
+    </div>
+    
+    <!-- Tags -->
+    {{ if .Params.tags }}
+    <div class="post-tags">
+      <h3>Tags</h3>
+      <div class="tags-list">
+        {{ range .Params.tags }}
+        <a href="{{ `tags/` | relURL }}{{ . | urlize }}" class="tag-link">{{ . }}</a>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+    
+    <!-- Share Buttons -->
+    {{ if $showShare }}
+    <div class="share-buttons">
+      <h3>Share this post</h3>
+      <div class="share-links">
+        <a href="https://twitter.com/intent/tweet?url={{ .Permalink }}&text={{ .Title | urlize }}" 
+           class="share-link share-twitter" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Share on Twitter">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18.5 4.5c-.7.3-1.4.5-2.2.6.8-.5 1.4-1.2 1.7-2.1-.7.4-1.5.7-2.4.9-.7-.7-1.7-1.2-2.8-1.2-2.1 0-3.8 1.7-3.8 3.8 0 .3 0 .6.1.9-3.2-.2-6-1.7-7.9-4-.3.6-.5 1.2-.5 1.9 0 1.3.7 2.5 1.7 3.2-.6 0-1.2-.2-1.7-.5v.1c0 1.9 1.3 3.4 3.1 3.8-.3.1-.7.1-1 .1-.3 0-.5 0-.8-.1.5 1.5 1.9 2.6 3.6 2.6-1.3 1-3 1.6-4.8 1.6-.3 0-.6 0-.9-.1 1.7 1.1 3.7 1.7 5.9 1.7 7.1 0 11-5.9 11-11v-.5c.8-.5 1.4-1.2 2-2z" fill="currentColor"/>
+          </svg>
+          Twitter
+        </a>
+        
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ .Permalink }}" 
+           class="share-link share-linkedin" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Share on LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 0H2C.9 0 0 .9 0 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V2c0-1.1-.9-2-2-2zM6 16H3V8h3v8zM4.5 6.5c-1 0-1.8-.8-1.8-1.8s.8-1.8 1.8-1.8 1.8.8 1.8 1.8-.8 1.8-1.8 1.8zM17 16h-3v-4c0-1.1 0-2.5-1.5-2.5S11 11.4 11 12.5V16H8V8h3v1.1c.4-.8 1.4-1.3 2.3-1.3 2.4 0 2.7 1.6 2.7 3.6V16z" fill="currentColor"/>
+          </svg>
+          LinkedIn
+        </a>
+        
+        <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink }}" 
+           class="share-link share-facebook" 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Share on Facebook">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 2H2C.9 2 0 2.9 0 4v12c0 1.1.9 2 2 2h12l4-4V4c0-1.1-.9-2-2-2zM6 16H2V8h4v8zm-2-9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm14 9h-4v-4c0-1.1 0-2.5-1.5-2.5S11 11.4 11 12.5V16H7V8h4v1.1c.6-.8 1.6-1.3 2.7-1.3 2.9 0 3.3 1.9 3.3 4.4V16z" fill="currentColor"/>
+          </svg>
+          Facebook
+        </a>
+        
+        <a href="mailto:?subject={{ .Title }}&body=Check out this article: {{ .Permalink }}" 
+           class="share-link share-email" 
+           aria-label="Share via Email">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 4h14c.3 0 .5.2.5.5v11c0 .3-.2.5-.5.5H3c-.3 0-.5-.2-.5-.5V4.5c0-.3.2-.5.5-.5zM10 11L3 6.5V5l7 4.5 7-4.5v1.5l-7 4.5z" fill="currentColor"/>
+          </svg>
+          Email
+        </a>
+      </div>
+    </div>
+    {{ end }}
+    
+    <!-- Author Box -->
+    {{ if site.Params.features.author_box }}
+    {{ partial "author-box.html" . }}
+    {{ end }}
+    
+    <!-- Related Posts -->
+    {{ if $showRelated }}
+    {{ $related := .Site.RegularPages.Related . | first 3 }}
+    {{ if $related }}
+    <div class="related-posts">
+      <h3>Related Posts</h3>
+      <div class="related-posts-grid">
+        {{ range $related }}
+        <article class="related-post-card">
+    <!-- old code 		
+          {{ if .Params.featured_image }}
+          <div class="related-post-image">
+            <a href="{{ .RelPermalink }}">
+              <img src="{{ .Params.featured_image }}" alt="{{ .Title }}" loading="lazy">
+            </a>
+          </div>
+          {{ end }} -->
+    <!-- new code begin -->
+
+{{ $relatedPost := . }}
+
+{{ with $relatedPost.Params.featured_image }}
+  {{ $imagePath := . }}
+
+  {{ with $relatedPost.Resources.GetMatch $imagePath }}
+  <div class="related-post-image">
+    <a href="{{ $relatedPost.RelPermalink }}">
+      <img
+        src="{{ .RelPermalink }}"
+        alt="{{ $relatedPost.Title }}"
+        loading="lazy">
+    </a>
+  </div>
+  {{ else }}
+    {{ warnf "Featured image %q not found in bundle for related post %q" $imagePath $relatedPost.Title }}
+  {{ end }}
+{{ end }}
+
+    <!-- new code end -->
+	
+          <div class="related-post-content">
+            <h4 class="related-post-title">
+              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+            </h4>
+            <time class="related-post-date" datetime="{{ .Date.Format "2006-01-02" }}">
+              {{ .Date.Format "January 2, 2006" }}
+            </time>
+          </div>
+        </article>
+        {{ end }}
+      </div>
+    </div>
+    {{ end }}
+    {{ end }}
+    
+    <!-- Comments -->
+    {{ if $showComments }}
+    <div class="comments-section" id="comments">
+      <h3>Comments</h3>
+      {{ if site.Params.comments.disqus_shortname }}
+      <div id="disqus_thread"></div>
+      <script>
+        var disqus_config = function () {
+          this.page.url = '{{ .Permalink }}';
+          this.page.identifier = '{{ .File.UniqueID }}';
+        };
+        (function() {
+          var d = document, s = d.createElement('script');
+          s.src = 'https://{{ site.Params.comments.disqus_shortname }}.disqus.com/embed.js';
+          s.setAttribute('data-timestamp', +new Date());
+          (d.head || d.body).appendChild(s);
+        })();
+      </script>
+      <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript">comments powered by Disqus.</a></noscript>
+      {{ else if site.Params.comments.giscus_repo }}
+      <script src="https://giscus.app/client.js"
+        data-repo="{{ site.Params.comments.giscus_repo }}"
+        data-repo-id="{{ site.Params.comments.giscus_repo_id }}"
+        data-category="{{ site.Params.comments.giscus_category }}"
+        data-category-id="{{ site.Params.comments.giscus_category_id }}"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="{{ site.Params.comments.giscus_theme | default "light" }}"
+        data-lang="{{ site.Language.Lang }}"
+        crossorigin="anonymous"
+        async>
+      </script>
+      {{ else }}
+      <p class="comments-placeholder">Comments are closed for this post.</p>
+      {{ end }}
+    </div>
+    {{ end }}
+  </article>
+</div>
+
+{{ if $sidebarEnabled }}
+  </main>
+  {{ partial "sidebar.html" . }}
+</div>
+{{ end }}
+
+<!-- Schema.org Structured Data -->
+{{ $schemaImage := site.Params.logo | absURL }}
+
+{{ with .Params.featured_image }}
+  {{ with $.Resources.GetMatch . }}
+    {{ $schemaImage = .Permalink }}
+  {{ end }}
+{{ end }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "{{ .Type | default "Article" }}",
+  "headline": "{{ .Title }}",
+  "description": "{{ .Description }}",
+  "image": {{ $schemaImage | jsonify }},
+  "datePublished": "{{ .Date.Format "2006-01-02T15:04:05Z" }}",
+  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z" }}",
+  "author": {
+    "@type": "Person",
+    "name": "{{ .Params.author | default site.Params.author }}"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "{{ site.Title }}",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ site.Params.logo | absURL }}"
+    }
+  },
+  "url": "{{ .Permalink }}",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{ .Permalink }}"
+  },
+  "wordCount": {{ .WordCount }},
+  "timeRequired": "PT{{ .ReadingTime }}M"
+}
+</script>
+{{ end }}
