@@ -171,61 +171,58 @@
     {{ partial "author-box.html" . }}
     {{ end }}
     
-    <!-- Related Posts -->
-    {{ if $showRelated }}
-    {{ $related := .Site.RegularPages.Related . | first 3 }}
-    {{ if $related }}
+   <!-- Related Posts -->
+{{ if $showRelated }}
+  {{ $related := .Site.RegularPages.Related . | first 3 }}
+
+  {{ if $related }}
     <div class="related-posts">
       <h3>Related Posts</h3>
       <div class="related-posts-grid">
-        {{ range $related }}
-        <article class="related-post-card">
-    <!-- old code 		
-          {{ if .Params.featured_image }}
-          <div class="related-post-image">
-            <a href="{{ .RelPermalink }}">
-              <img src="{{ .Params.featured_image }}" alt="{{ .Title }}" loading="lazy">
-            </a>
-          </div>
-          {{ end }} -->
-    <!-- new code begin -->
 
-{{ $relatedPost := . }}
+        {{ range $relatedPost := $related }}
+          <article class="related-post-card">
 
-{{ with $relatedPost.Params.featured_image }}
-  {{ $imagePath := . }}
+            {{ $imagePath := $relatedPost.Params.featured_image }}
 
-  {{ with $relatedPost.Resources.GetMatch $imagePath }}
-  <div class="related-post-image">
-    <a href="{{ $relatedPost.RelPermalink }}">
-      <img
-        src="{{ .RelPermalink }}"
-        alt="{{ $relatedPost.Title }}"
-        loading="lazy">
-    </a>
-  </div>
-  {{ else }}
-    {{ warnf "Featured image %q not found in bundle for related post %q" $imagePath $relatedPost.Title }}
+            {{ if $imagePath }}
+              {{ $image := $relatedPost.Resources.GetMatch $imagePath }}
+
+              {{ with $image }}
+                <div class="related-post-image">
+                  <a href="{{ $relatedPost.RelPermalink }}">
+                    <img
+                      src="{{ .RelPermalink }}"
+                      alt="{{ $relatedPost.Title }}"
+                      loading="lazy">
+                  </a>
+                </div>
+              {{ else }}
+                {{ warnf "Related post image not found: post=%q, image=%q, bundle=%q" $relatedPost.Title $imagePath $relatedPost.File.Dir }}
+              {{ end }}
+            {{ end }}
+
+            <div class="related-post-content">
+              <h4 class="related-post-title">
+                <a href="{{ $relatedPost.RelPermalink }}">
+                  {{ $relatedPost.Title }}
+                </a>
+              </h4>
+
+              <time class="related-post-date"
+                datetime="{{ $relatedPost.Date.Format "2006-01-02" }}">
+                {{ $relatedPost.Date.Format "January 2, 2006" }}
+              </time>
+            </div>
+
+          </article>
+        {{ end }}
+
+      </div>
+    </div>
   {{ end }}
 {{ end }}
 
-    <!-- new code end -->
-	
-          <div class="related-post-content">
-            <h4 class="related-post-title">
-              <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-            </h4>
-            <time class="related-post-date" datetime="{{ .Date.Format "2006-01-02" }}">
-              {{ .Date.Format "January 2, 2006" }}
-            </time>
-          </div>
-        </article>
-        {{ end }}
-      </div>
-    </div>
-    {{ end }}
-    {{ end }}
-    
     <!-- Comments -->
     {{ if $showComments }}
     <div class="comments-section" id="comments">

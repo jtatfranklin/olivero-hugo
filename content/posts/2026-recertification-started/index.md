@@ -8,7 +8,7 @@ draft: false
 featured_image: "lrpa-exhibit-scorp.jpg"
 reading_time: 5
 tags: ["scorp", "promotion", "lrpa", "survey", "recreation"]
-summary: "A short description of the contents of this news post is as follows. The State has initiated the process to recertify the 2020 SCORP document until 2030."
+summary: "The State has initiated the process to recertify the 2020 SCORP document until 2030."
 ---
 
 Louisiana State Parks, Division of Outdoor Recreation has initiated the process to seek recertification of the 2020 SCORP (Statewide Comprehensive Outdoor Recreation Plan) as required by the National park Service. Louisiana is striving to transition our existing 2020 SCORP from a 5-year to a 10-year plan, extending its application through 2030. 
