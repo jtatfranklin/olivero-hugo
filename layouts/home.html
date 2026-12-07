@@ -3,7 +3,7 @@
   <!-- Hero section -->
   <section class="hero-section">
     <div class="hero-content">
-      <img src="/images/welcome-image.jpg" alt="Welcome to PlayOutdoorsLA.com" class="hero-image" loading="lazy">
+      <img src="/images/welcome-image2.jpg" alt="Welcome to PlayOutdoorsLA.com" class="hero-image" loading="lazy">
       {{ if .Content }}
       <div class="hero-text">
         {{ .Content }}
@@ -11,7 +11,6 @@
       {{ end }}
     </div>
   </section>
-  
 
   
   <!-- Recent posts -->
@@ -24,7 +23,7 @@
     <h2 class="section-title">Latest News</h2>
     <p class="section-description">Recent information from Louisiana's Division of Outdoor Recreation</p>
   </header>
-  
+ 
   <div class="posts-grid">
     {{ range first 3 ($posts.ByDate.Reverse) }}
     <article class="post-card">

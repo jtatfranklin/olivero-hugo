@@ -36,7 +36,6 @@ locale = 'en-us'
 [pagination]
   pagerSize = 6
 
- 
 # Languages configuration
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = true
@@ -67,14 +66,14 @@ defaultContentLanguageInSubdir = true
   description = "Get outside and enjoy the real Louisiana." # appears on site header as 
   author = "Franklin Associates"
   author_url = "https://franklinassociates.com"
-  logo = "/images/PlayOutdoors_sm.png"
+  logo = "/images/PlayOutdoors.png"
   show_share_buttons = false
   default_theme = "light" # Options: "light", "dark", "system"
   
   # Custom assets (optional)
-   custom_css = ["css/custom.css"] # Add custom CSS files, e.g., ["css/custom.css"]
+    custom_css = ["css/custom.css"] # Add custom CSS files, e.g., ["css/custom.css"]
   # custom_css = [] # this omits use of custom.css file
-  custom_js = []  # Add custom JS files, e.g., ["js/custom.js"]
+    custom_js = []  # Add custom JS files, e.g., ["js/custom.js"]
   
   # Header customization
   [params.header]
@@ -178,12 +177,12 @@ The SCORP plan attempts to inventory all facilities and lands across the state, 
     weight = 20
     
   [[menu.main]]
-    name = "News"
+    name = "Posts"
     url = "/posts/"
     weight = 30
     
   [[menu.main]]
-    name = "Maps"
+    name = "LORI"
     url = "/lori/"
     weight = 40
     
