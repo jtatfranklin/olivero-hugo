@@ -6,7 +6,7 @@ tags: ["trails","hiking","walking"]
 series: ["recreation"]
 categories: ["news"]
 featured_image: "story-graphic02.jpg"
-
+table_of_contents: false
 summary: "Trails is our outdoor recreation theme for March."
 ---
 *Walking is good for you!*
@@ -15,9 +15,9 @@ For most of us walking is an enjoyable form of exercise that is easy to fit into
 
 [Learn about the program](https://www.crt.state.la.us/louisiana-state-parks/grant-opportunities-for-outdoor-recreation/recreational-trails/) at the Louisiana State Parks website.
 
-![LRTP Plan](/news/trails/Louisiana_Recreational_Trails_Program_Plan_2020-tn.jpg)
+![LRTP Plan](Louisiana_Recreational_Trails_Program_Plan_2020-tn.jpg)
 
-[LRTP Plan](https://www.crt.state.la.us/Assets/Parks/grants/RTPL/Louisiana_Recreational_Trails_Program_Plan.pdf) ![PDF](/featured_image/32px-adobe_pdf-icon.png)
+[LRTP Plan](https://www.crt.state.la.us/Assets/Parks/grants/RTPL/Louisiana_Recreational_Trails_Program_Plan.pdf) ![PDF](/images/32px-adobe_pdf-icon.png)
 
 # Health Benefits
 

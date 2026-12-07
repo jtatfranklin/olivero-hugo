@@ -7,6 +7,8 @@ category: "Announcement"
 featured_image: "/images/welcome-banner.svg"
 reading_time: 5
 tags: ["olivero", "hugo", "theme", "accessibility"]
+summary: ""
+table_of_contents: true
 ---
 
 # Welcome to Olivero Hugo Theme

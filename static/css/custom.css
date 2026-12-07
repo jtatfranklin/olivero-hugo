@@ -49,3 +49,35 @@ ul.pagination.pagination-default li.page-item .page-link:hover:not([aria-disable
   background-color: var(--color-primary);
   color: #fff;
 }
+
+
+/* ==========================================
+   Taxonomy Pages: Tags and Categories
+   ========================================== */
+
+main#main-content.site-main {
+    padding-left: 1.5rem;
+    padding-right: 1rem;
+}
+
+/* Taxonomy page post titles */
+main#main-content.site-main > h2 {
+    font-size: 1.1rem;
+    font-weight: 500;
+    line-height: 1.4;
+    margin: 0.85rem 0;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* Post title links */
+main#main-content.site-main > h2 > a {
+    color: var(--color-primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+main#main-content.site-main > h2 > a:hover {
+    color: #165a00;
+    text-decoration: underline;
+}

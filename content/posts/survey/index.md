@@ -6,7 +6,7 @@ tags: ["survey","recreation","public"]
 series: ["surveys"]
 categories: ["news"]
 featured_image: "survey-of-users-01.jpg"
-
+table_of_contents: false
 summary: "Online surveys offer an efficient means of collecting information from  recreation amenity users and providers."
 ---
 

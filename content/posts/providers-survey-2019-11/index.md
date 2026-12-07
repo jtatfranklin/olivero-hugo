@@ -6,7 +6,7 @@ tags: ["survey","recreation","providers"]
 series: ["surveys"]
 categories: ["news"]
 featured_image: "survey-of-providers-01.jpg"
-
+table_of_contents: false
 summary: "Providers of recreational amenities and supplies will be surveyed as part of the SCORP."
 ---
 

@@ -16,13 +16,13 @@ Louisiana's diverse habitats and location on the Mississippi flyway makes our st
 
 Considered a form of passive outdoor recreation, birding is easy to get into and can be enjoyed by people of all ages, all abilities, and at all levels of expertise. A basic pair of binoculars need not cost much and good places to search for birds may be as close as your neighborhood park or waterway. Many resources are available to encourage new birders or to answer ID questions including guides, phone apps, local experts or groups, Facebook groups, and LISTSRV email lists. Online resources can be very beneficial by organizing group meetings and festivals, by circulating reports of "rare bird alerts", and by offering data tracking services. Cornell University's [ebird](https://ebird.org/) website and smartphone apps provide a wealth of local, state, national and even world-wide data. By accessing this data resource we lean that Cameron Parish offers the greatest diversity of species in Louisiana - possibly due to expanses of remote beaches, salt marsh and wood lots - with Plaquemines and other coastal parishes ranking highly also. But Caddo Parish is also way up there on the state's species count list due to unique habitats attractive to western species who fly in for a visit. 
 
-{{< figure src="/news/spring-birding/map-cameron-hotspots.jpg" caption="Above: Hot spots in Cameron Parish courtesy of ebird.com" >}}
+{{< figure src="/posts/spring-birding/map-cameron-hotspots.jpg" caption="Above: Hot spots in Cameron Parish courtesy of ebird.com" >}}
 
 # Timing is Important
 
 Of those approximately 400+ bird species potentially viewable within our state many are just passing through and won't be here long. Songbird migration begins in earnest during mid March and lasts perhaps a month. The specific timing varies by species, by gender, by age and by weather pattern. During this time, many species are returning to their summer nesting habitats in the continental US or Canada from their winter feeding grounds in Central and South America. Of course the opposite migration occurs in late summer and early fall. This is why timing and a willingness to travel are important for serious bird watchers. Several of the communication and data tracking tools listed below, along with weather forecasts, may be used to strategically plan trips to locations which may yield views of avian species you're hoping to see. Most of these "hot spots" are publicly accessible outdoor recreation lands.
 
-{{< figure src="/news/spring-birding/prothonotary-warbler-usfws.jpg" caption="Above: Prothonotary Warbler aka *Swamp Canary*, credit: USFWS" >}}
+{{< figure src="/posts/spring-birding/prothonotary-warbler-usfws.jpg" caption="Above: Prothonotary Warbler aka *Swamp Canary*, credit: USFWS" >}}
 
 
 Whether for science or simply enjoying the flash of colorful feathers and cheerful birdsong, the pastime of bird watching is a rewarding hobby which offers measurable economic benefit to hotspot communities and concessionaires in Louisiana.

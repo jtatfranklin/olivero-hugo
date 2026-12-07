@@ -118,7 +118,7 @@ defaultContentLanguageInSubdir = true
   # Additional features
   [params.features]
     newsletter = false # Show newsletter signup
-    related_posts = true # Show related posts
+    related_posts = false # Show related posts
     author_box = false # Show author bio box
     table_of_contents = true # Show TOC on long pages
   # Disable TOC on specific pages by adding table_of_contents = false to front matter

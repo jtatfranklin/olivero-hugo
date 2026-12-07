@@ -6,7 +6,7 @@ tags: ["scorp","recreation"]
 series: ["surveys"]
 categories: ["news"]
 featured_image: "story-graphic01.jpg"
-
+table_of_contents: false
 summary: "What is the purpose of a Statwide Comprehensive Outdoor Recreation Plan?"
 ---
 # So what is a SCORP?

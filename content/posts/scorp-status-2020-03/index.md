@@ -20,7 +20,7 @@ As public servants, parks & recreation professionals have been extremely busy du
 
 While this initial rough draft of the 2020 SCORP is not ready for distribution, we will share the outline from its table of contents. This should help you to understand the scope and purpose of the study, which is critical for identifying outdoor recreation needs across the state and thereby inform administrators where funds should be targeted to address those needs.
 
-{{< figure src="/news/2020-03-31/SCORP-Outline-DRAFT-tn.jpg" caption="Click above to open PDF and comment." link="https://adobe.ly/2XvxJXy" >}}
+{{< figure src="SCORP-Outline-DRAFT-tn.jpg" caption="Click above to open PDF and comment." link="https://adobe.ly/2XvxJXy" >}}
 
 ---
 
@@ -45,4 +45,4 @@ Building upon the priority list the recreation planners will craft a strategy fo
 
 ---
 
-<center>Click for a [printer-friendly version](/news/2020-03-31/SCORP-Outline-DRAFT.pdf) of this draft outline.</center>
+Click for a [printer-friendly version](SCORP-Outline-DRAFT.pdf) of this SCORP draft outline.

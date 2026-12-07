@@ -6,6 +6,7 @@ tags: ["documents","recreation","users"]
 series: ["documents"]
 categories: ["news"]
 featured_image: "story-scorp-report2.jpg"
+table_of_contents: false
 summary: "You are invited to read and review the final draft of the 2020 Louisiana SCORP."
 ---
 We are pleased to announce that the 2020 - 2025 edition of the Louisiana SCORP (Statewide Comprehensive Outdoor Recreation Plan) is completed and available for your review and use. The document may be read  using the online document viewer below, or you may download a PDF version (54 MB) to your device by clicking the "down arrow" located in the top left corner of the document viewer window. This SCORP document is considered "final draft", meaning few additional changes are anticipated before it is fully complete, but if you notice an imperfection or error please let us know by clicking the email link below.

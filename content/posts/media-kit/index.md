@@ -5,7 +5,7 @@ title: "Media Kit"
 tags: ["survey","recreation","users"]
 series: ["surveys"]
 categories: ["news"]
-featured_image: "/images/news/toolkit-article-image.jpg"
+featured_image: "/images/posts/toolkit-article-image.jpg"
 
 summary: "Toolkit of materials for social media distribution."
 ---
@@ -21,13 +21,13 @@ We've developed images and a press release suitable for distribution via social 
 
 This press release one-pager is available for download as a PDF by clicking the image below.
 
-<center> [![Press Release](/images/news/SCORP_Press_Release_4Nov2019.jpg)](/files/SCORP_Press_Release_4Nov2019.pdf)</center>
+<center> [![Press Release](/images/posts/SCORP_Press_Release_4Nov2019.jpg)](/files/SCORP_Press_Release_4Nov2019.pdf)</center>
 
 ### Flyer for the Public Survey
 
 This flyer is available as a PDF by clicking the image below. It is US letter sized, and may be used to encourage participation in the public survey of outdoor recreation preferences.
 
-<center> [![Flyer](/images/news/Toolkit_Survey_Flyer-COLOR.jpg)](/files/Toolkit_Survey_Flyer-COLOR.pdf)</center>
+<center> [![Flyer](/images/posts/Toolkit_Survey_Flyer-COLOR.jpg)](/files/Toolkit_Survey_Flyer-COLOR.pdf)</center>
 
 ---
 
